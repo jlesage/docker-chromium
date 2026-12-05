@@ -56,6 +56,15 @@ app:
           [default seccomp profile]: https://github.com/moby/moby/blob/master/vendor/github.com/moby/profiles/seccomp/default.json
           [seccomp profile]: https://docs.docker.com/engine/security/seccomp/
   changelog:
+    - version: 26.12.1
+      date: 2026-12-05
+      changes:
+        - 'Updated Chromium to version 158.0.8127.107-r0.'
+        - 'Updated baseimage to version 4.15.3, which brings the following changes:'
+        - '2:Fixed web interface failing with an error when the browser reclaims an idle H.264 decoder.'
+        - '2:Fixed web interface not painting the newest decoded full-screen frame.'
+        - '2:Fixed web interface failing with an error when the browser window is resized.'
+        - '2:The underlying distro packages have been updated to get all security updates.'
     - version: 26.11.4
       date: 2026-11-26
       changes:
