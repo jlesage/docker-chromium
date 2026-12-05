@@ -14,13 +14,13 @@ RUN strip check_pid_namespace
 RUN chmod u+s check_pid_namespace
 
 # Pull base image.
-FROM jlesage/baseimage-gui:alpine-3.24-v4.15.3
+FROM jlesage/baseimage-gui:alpine-3.25-v4.15.3
 
 # Docker image version is provided via build arg.
 ARG DOCKER_IMAGE_VERSION=
 
 # Define software versions.
-ARG CHROMIUM_VERSION=158.0.8127.107-r0
+ARG CHROMIUM_VERSION=158.0.8127.88-r0
 
 # Define software download URLs.
 
