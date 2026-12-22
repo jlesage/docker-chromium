@@ -20,7 +20,7 @@ FROM jlesage/baseimage-gui:alpine-3.25-v4.15.4
 ARG DOCKER_IMAGE_VERSION=
 
 # Define software versions.
-ARG CHROMIUM_VERSION=158.0.8127.107-r0
+ARG CHROMIUM_VERSION=159.0.8154.58-r0
 
 # Define software download URLs.
 
